@@ -4,23 +4,21 @@
 
 # Nodetrail
 
-Nodetrail is a read-only onchain checker for tokens and the wallets behind them, on 61 chains.
+Nodetrail is an onchain checker for tokens and the wallets behind them, on many chains. It shows facts only and never touches your funds.
 
 **Scan first. Ape different.™**
-
-Full chain list: [nodetrail.io/developers](https://nodetrail.io/developers). Hyperliquid is coming soon.
 
 ## What we do
 
 - Check a token or wallet in seconds at [nodetrail.io/scan](https://nodetrail.io/scan), or check Solana tokens with [@nodetrailbot](https://t.me/nodetrailbot)
 - Read the onchain trail: the creator wallet, fees claimed and creator sales, mint and freeze authority, and top holders
 - Pay per scan with USDC: bots and AI agents can pay per call through x402, and people can pay from their own wallet on [nodetrail.io/scan](https://nodetrail.io/scan). See the [developer docs](https://nodetrail.io/developers)
-- Stay read-only: we never hold your funds or keys, and we never ask for a seed phrase
+- We never hold your funds or keys, and we never ask for a seed phrase
 - Link out to public explorers so you can verify the same facts
 
 ## Official links
 
-[Site](https://nodetrail.io) · [Scan](https://nodetrail.io/scan) · [Developers](https://nodetrail.io/developers) · [X](https://x.com/nodetrailio) · [Telegram](https://t.me/nodetrailio) · [YouTube](https://www.youtube.com/@nodetrailio) · [TikTok](https://www.tiktok.com/@nodetraillabsllc) · [Discord](https://discord.gg/aPYz2NN7gC) · [Bot](https://t.me/nodetrailbot) · [GitHub](https://github.com/nodetrailio) · [Security](https://nodetrail.io/security)
+[Site](https://nodetrail.io) · [Scan](https://nodetrail.io/scan) · [X](https://x.com/nodetrailio) · [Telegram](https://t.me/nodetrailio) · [YouTube](https://www.youtube.com/@nodetraillabsllc) · [TikTok](https://www.tiktok.com/@nodetraillabsllc) · [Discord](https://discord.gg/aPYz2NN7gC) · [Bot](https://t.me/nodetrailbot) · [Facebook](https://www.facebook.com/nodetrailiollc) · [GitHub](https://github.com/nodetrailio) · [Security](https://nodetrail.io/security)
 
 ## Security
 
